@@ -66,7 +66,7 @@ export default function Dashboard() {
 
   const exportCSV = () =>
     downloadCSV(
-      `teamgenix-summary-${range}d.csv`,
+      `toopshine-summary-${range}d.csv`,
       d.s.map((r) => ({ period: r.label, revenue: r.revenue, orders: r.orders, previous_period_revenue: r.prev })),
     );
 

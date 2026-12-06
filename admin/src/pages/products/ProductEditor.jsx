@@ -322,13 +322,13 @@ export default function ProductEditor() {
 
           <Card title="Search engine listing">
             <div className="mb-4 rounded-xl border border-border bg-surface-2 p-4">
-              <p className="text-xs text-ink-muted">teamgenix.in › product › {p.id || slugify(p.code || p.name) || 'new-product'}</p>
-              <p className="mt-0.5 line-clamp-1 text-[1.05rem] font-medium text-[#1a0dab] dark:text-[#8ab4f8]">{p.seoTitle || `${p.name || 'Product name'} | TeamGenix Store`}</p>
+              <p className="text-xs text-ink-muted">toopshine.com › product › {p.id || slugify(p.code || p.name) || 'new-product'}</p>
+              <p className="mt-0.5 line-clamp-1 text-[1.05rem] font-medium text-[#1a0dab] dark:text-[#8ab4f8]">{p.seoTitle || `${p.name || 'Product name'} | Toopshine`}</p>
               <p className="mt-0.5 line-clamp-2 text-sm text-ink-muted">{p.seoDescription || p.desc || 'Product description will appear here.'}</p>
             </div>
             <div className="grid gap-4">
               <Field label="Page title" hint={`${(p.seoTitle || '').length}/60`}>
-                <Input maxLength={70} value={p.seoTitle} onChange={(e) => set({ seoTitle: e.target.value })} placeholder={`${p.name} | TeamGenix Store`} />
+                <Input maxLength={70} value={p.seoTitle} onChange={(e) => set({ seoTitle: e.target.value })} placeholder={`${p.name} | Toopshine`} />
               </Field>
               <Field label="Meta description" hint={`${(p.seoDescription || '').length}/160`}>
                 <Textarea rows={2} maxLength={170} value={p.seoDescription} onChange={(e) => set({ seoDescription: e.target.value })} />

@@ -29,7 +29,7 @@ export function printInvoice(o, settings) {
     .map((l, i) => `<tr><td>${i + 1}</td><td><b>${e(l.name)}</b>${l.option ? `<br><span class="muted">${e(l.option)}</span>` : ''}<br><span class="muted">SKU ${e(l.code)}</span></td><td>${e(l.hsn ?? '9603')}</td><td class="r">${l.qty}</td><td class="r">${inr(l.price)}</td><td class="r">${inr(l.total)}</td></tr>`)
     .join('');
   const html = `
-  <div class="row"><div style="display:flex;gap:10px;align-items:center">${mark}<div><h1>TEAMGENIX</h1><div class="muted">${e(settings.store.legalName)}</div></div></div>
+  <div class="row"><div style="display:flex;gap:10px;align-items:center">${mark}<div><h1>TOOPSHINE</h1><div class="muted">${e(settings.store.legalName)}</div></div></div>
   <div style="text-align:right"><div class="tag">TAX INVOICE</div><div style="margin-top:6px"><b>${e(settings.tax.invoicePrefix)}${e(o.id.slice(-6))}</b></div><div class="muted">${fmtDate(o.createdAt)} · Order ${e(o.id)}</div></div></div>
   <div class="row" style="margin-top:20px">
     <div class="box"><div class="muted">Sold by</div><b>${e(settings.store.legalName)}</b><br>${e(settings.store.address)}<br>GSTIN: <b>${e(settings.store.gstin)}</b></div>

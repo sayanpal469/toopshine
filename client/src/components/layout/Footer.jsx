@@ -59,7 +59,7 @@ export default function Footer() {
         <div className="lg:col-span-4">
           <Logo />
           <p className="mt-4 max-w-xs text-[13.5px] text-ink-500">
-            Professional housekeeping and facility-management supplies — the same tools trusted by TeamGenix crews across 500+ sites.
+            Professional housekeeping and facility-management supplies — the same tools trusted by Toopshine crews across 500+ sites.
           </p>
           <div className="mt-5 space-y-1.5 text-[13px] text-ink-700">
             <a href={SITE.phoneLink} className="flex items-center gap-2 hover:text-ink-900"><Icons.Phone className="size-4" /> {SITE.phone}</a>
@@ -71,7 +71,7 @@ export default function Footer() {
               { I: Social.Instagram, href: '#', l: 'Instagram' },
               { I: Social.Facebook, href: '#', l: 'Facebook' },
               { I: Social.Linkedin, href: '#', l: 'LinkedIn' },
-              { I: Social.WhatsApp, href: waLink('Hi TeamGenix!'), l: 'WhatsApp' },
+              { I: Social.WhatsApp, href: waLink('Hi Toopshine!'), l: 'WhatsApp' },
             ].map(({ I, href, l }) => (
               <a key={l} href={href} aria-label={l} target="_blank" rel="noreferrer" className="grid size-10 place-items-center rounded-full border border-sand-300 text-ink-700 transition hover:border-brand-900 hover:bg-brand-900 hover:text-cream-50">
                 <I className="size-[18px]" />
@@ -100,7 +100,7 @@ export default function Footer() {
       </div>
       <div className="border-t border-sand-200">
         <div className="wrap flex flex-col items-center justify-between gap-3 py-5 text-[12px] text-ink-500 sm:flex-row">
-          <p>© {new Date().getFullYear()} TeamGenix. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Toopshine. All rights reserved.</p>
           <div className="flex flex-wrap items-center justify-center gap-2">
             {['UPI', 'Cards', 'Net Banking', 'COD', 'GST Invoice'].map((m) => (
               <span key={m} className="rounded-sm border border-sand-300 bg-white px-2 py-1 text-[10.5px] font-bold tracking-wide text-ink-700">{m}</span>

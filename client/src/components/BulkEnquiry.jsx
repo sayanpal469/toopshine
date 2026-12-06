@@ -49,7 +49,7 @@ export function buildBulkMessage(items, contact = {}) {
   ].filter(Boolean);
   const link = items.length === 1 && typeof window !== 'undefined' ? `\n\nProduct link: ${window.location.origin}/product/${items[0].id}` : '';
   return [
-    'Hi TeamGenix, I would like a *bulk quote* for:',
+    'Hi Toopshine, I would like a *bulk quote* for:',
     '',
     list,
     who.length ? `\n${who.join('\n')}` : '',

@@ -255,12 +255,12 @@ export function buildSeed() {
   };
 
   const settings = {
-    store: { name: 'TeamGenix', tagline: 'Your Facility Management Partner', phone: '+91 89185 86473', whatsapp: '918918586473', email: 'contact@teamgenix.in', address: 'Sector V, Salt Lake, Kolkata 700091, West Bengal', gstin: '19AAKCT1234F1Z5', legalName: 'TeamGenix Facility Services Pvt. Ltd.', catalogue: '/Teamgenix_Product_Catalogue.pdf' },
+    store: { name: 'Toopshine', tagline: 'Ultimate Cleaning & Safety Supplies', phone: '+91 89185 86473', whatsapp: '918918586473', email: 'contact@toopshine.com', address: 'Sector V, Salt Lake, Kolkata 700091, West Bengal', gstin: '19AAKCT1234F1Z5', legalName: 'TeamGenix Facility Services Pvt. Ltd.', catalogue: '/Teamgenix_Product_Catalogue.pdf' },
     shipping: { freeAbove: 1999, flatRate: 99, codEnabled: true, codLimit: 10000, codFee: 0, sameDayCutoff: '14:00', sameDayCities: ['Kolkata', 'Howrah', 'New Town', 'Salt Lake'], dispatchDays: 2 },
     tax: { inclusive: true, defaultGst: 18, invoicePrefix: 'TG/26-27/', showHsn: true },
     tiers: BULK_TIERS.map((t) => ({ ...t })),
     payments: { upi: true, card: true, net: true, cod: true, gateway: 'Razorpay', mode: 'Test' },
-    notifications: { newOrder: true, lowStock: true, newEnquiry: true, newReview: true, dailySummary: false, email: 'orders@teamgenix.in', whatsappAlerts: true },
+    notifications: { newOrder: true, lowStock: true, newEnquiry: true, newReview: true, dailySummary: false, email: 'orders@toopshine.com', whatsappAlerts: true },
   };
 
   const activity = [

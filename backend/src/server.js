@@ -17,7 +17,7 @@ async function start() {
     process.exit(1);
   }
 
-  server = app.listen(env.PORT, () => logger.info(`TeamGenix API on :${env.PORT} (${env.NODE_ENV}) · payments: ${env.razorpay ? `Razorpay ${env.razorpay.mode}` : 'manual (no gateway keys)'}`));
+  server = app.listen(env.PORT, () => logger.info(`Toopshine API on :${env.PORT} (${env.NODE_ENV}) · payments: ${env.razorpay ? `Razorpay ${env.razorpay.mode}` : 'manual (no gateway keys)'}`));
   startPaymentSweeper();
   expireUnpaidOrders().catch(() => {});
   server.headersTimeout = 30_000;

@@ -1,6 +1,6 @@
-# TeamGenix — Admin Panel
+# Toopshine — Admin Panel
 
-Staff console for the TeamGenix facility store (`../client`): orders, bulk quotes, catalogue, stock, pricing, marketing and the storefront.
+Staff console for the Toopshine facility store (`../client`): orders, bulk quotes, catalogue, stock, pricing, marketing and the storefront.
 
 Every screen reads and writes the **backend API** (`../backend`). Every change is validated on the server and written to the Activity log.
 

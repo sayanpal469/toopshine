@@ -173,7 +173,7 @@ function TaxSection() {
   const { d, set, dirty, reset, save, saving } = useSection('tax');
   return (
     <>
-      <Card title="GST" subtitle="TeamGenix prices are GST-inclusive.">
+      <Card title="GST" subtitle="Toopshine prices are GST-inclusive.">
         <ToggleRow title="Prices include GST" text="Tax is backed out of the price on invoices (recommended for B2C)." checked={d.inclusive} onChange={(inclusive) => set({ inclusive })} />
         <ToggleRow title="Show HSN code on invoices" checked={d.showHsn} onChange={(showHsn) => set({ showHsn })} />
         <div className="grid gap-4 border-t border-border pt-4 sm:grid-cols-2">

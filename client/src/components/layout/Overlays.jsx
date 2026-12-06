@@ -352,7 +352,7 @@ function MobileMenu() {
         <div className="mt-6 space-y-3 rounded-lg bg-brand-900 p-4 text-cream-50">
           <p className="font-display text-[16px] font-semibold text-cream-50">Need help ordering?</p>
           <a href={SITE.phoneLink} className="flex items-center gap-2 text-[13px]"><Phone className="size-4" /> {SITE.phone}</a>
-          <a href={waLink('Hi TeamGenix, I need help with an order.')} target="_blank" rel="noreferrer" className="flex items-center gap-2 text-[13px]">
+          <a href={waLink('Hi Toopshine, I need help with an order.')} target="_blank" rel="noreferrer" className="flex items-center gap-2 text-[13px]">
             <Social.WhatsApp className="size-4" /> Chat on WhatsApp
           </a>
         </div>
@@ -447,7 +447,7 @@ function Toaster() {
 function FloatingWhatsApp() {
   return (
     <a
-      href={waLink('Hi TeamGenix, I have a question about your products.')}
+      href={waLink('Hi Toopshine, I have a question about your products.')}
       target="_blank"
       rel="noreferrer"
       aria-label="Chat on WhatsApp"

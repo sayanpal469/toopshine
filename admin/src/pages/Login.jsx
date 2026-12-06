@@ -97,7 +97,7 @@ export default function Login() {
               <br />
               from one place.
             </h1>
-            <p className="mt-4 text-[0.95rem] leading-relaxed text-[#f8f7f3]/70">Orders, bulk quotes, stock, pricing and the storefront — all in sync with teamgenix.in.</p>
+            <p className="mt-4 text-[0.95rem] leading-relaxed text-[#f8f7f3]/70">Orders, bulk quotes, stock, pricing and the storefront — all in sync with toopshine.com.</p>
             <div className="mt-8 grid grid-cols-3 gap-3">
               {[
                 ['91', 'Products'],
@@ -111,7 +111,7 @@ export default function Login() {
               ))}
             </div>
           </motion.div>
-          <p className="text-xs text-[#f8f7f3]/40">© {new Date().getFullYear()} TeamGenix Facility Services</p>
+          <p className="text-xs text-[#f8f7f3]/40">© {new Date().getFullYear()} Toopshine</p>
         </div>
       </div>
 
@@ -120,7 +120,7 @@ export default function Login() {
         <motion.form initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, ease: EASE }} onSubmit={submit} className="w-full max-w-sm">
           <img src={logoUrl} alt="Toopshine" width="517" height="180" className="h-12 w-auto lg:hidden" draggable="false" />
           <h2 className="mt-4 text-[1.9rem] font-semibold lg:mt-0">{ticket ? 'Two-step check' : 'Sign in'}</h2>
-          <p className="mt-1 text-sm text-ink-muted">{ticket ? 'Enter the 6-digit code from your authenticator app.' : 'Use your TeamGenix admin account.'}</p>
+          <p className="mt-1 text-sm text-ink-muted">{ticket ? 'Enter the 6-digit code from your authenticator app.' : 'Use your Toopshine admin account.'}</p>
 
           {ticket ? (
             <label className="mt-8 block">

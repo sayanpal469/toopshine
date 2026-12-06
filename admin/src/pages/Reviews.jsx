@@ -62,7 +62,7 @@ function ReviewCard({ r, i }) {
       )}
       {r.reply && !replying && (
         <div className="mt-3 rounded-xl border-l-4 border-accent bg-accent-soft/50 p-3 text-sm">
-          <p className="mb-0.5 text-xs font-bold text-accent">TeamGenix replied</p>
+          <p className="mb-0.5 text-xs font-bold text-accent">Toopshine replied</p>
           {r.reply}
         </div>
       )}

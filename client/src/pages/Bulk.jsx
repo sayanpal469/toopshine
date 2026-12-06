@@ -22,7 +22,7 @@ const FAQ = [
   ['What is the minimum order for bulk pricing?', 'Bulk discounts start at just 12 units of a single product (5% off) and apply automatically in the cart. Custom trade pricing kicks in for larger, recurring orders.'],
   ['Do you deliver outside Kolkata?', 'Yes — we ship pan-India. Kolkata and nearby districts get same/next-day delivery; other cities usually take 3–5 working days.'],
   ['Can I get products branded or colour-coded?', 'Many mops, buckets and caddies are available in colour-coded sets for zone hygiene. Ask us for custom branding on large orders.'],
-  ['Do you also provide housekeeping staff?', 'Yes. TeamGenix is a full facility-management company — we can supply manpower, supervision and consumables together.'],
+  ['Do you also provide housekeeping staff?', 'Yes. Toopshine is a full facility-management company — we can supply manpower, supervision and consumables together.'],
 ];
 
 export default function Bulk() {
@@ -45,7 +45,7 @@ export default function Bulk() {
             <span className="block font-script text-[1.2em] font-normal tracking-normal text-leaf-500">priced for scale.</span>
           </h1>
           <p className="mt-4 max-w-lg text-[14.5px] text-cream-50/75 lg:text-[16px]">
-            Hospitals, offices, hotels, factories and housing societies restock with TeamGenix. Tell us what you need — we’ll send a
+            Hospitals, offices, hotels, factories and housing societies restock with Toopshine. Tell us what you need — we’ll send a
             quote within 2 working hours.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
@@ -109,7 +109,7 @@ export default function Bulk() {
               ))}
             </div>
             <a
-              href={waLink('Hi TeamGenix, I would like a bulk quote for facility supplies.')}
+              href={waLink('Hi Toopshine, I would like a bulk quote for facility supplies.')}
               target="_blank"
               rel="noreferrer"
               className="mt-8 flex items-center gap-4 rounded-lg bg-[#25D366]/10 p-4 transition hover:bg-[#25D366]/20"

@@ -142,7 +142,7 @@ r.post(
     const admin = await Admin.findById(req.admin._id).select('+totpPendingEnc');
     admin.totpPendingEnc = encrypt(secret);
     await admin.save();
-    const otpauth = authenticator.keyuri(admin.email, 'TeamGenix Admin', secret);
+    const otpauth = authenticator.keyuri(admin.email, 'Toopshine Admin', secret);
     res.json({ secret, otpauth, qr: await QRCode.toDataURL(otpauth, { margin: 1, width: 220 }) });
   }),
 );

@@ -77,7 +77,7 @@ export function createApp() {
 
   // production: the same server also serves the store (/) and the admin panel (/admin)
   const frontends = mountFrontends(app);
-  if (!frontends.client) app.get('/', (_req, res) => res.json({ name: 'TeamGenix API', version: 'v1' }));
+  if (!frontends.client) app.get('/', (_req, res) => res.json({ name: 'Toopshine API', version: 'v1' }));
 
   app.use(notFound);
   app.use(errorHandler);

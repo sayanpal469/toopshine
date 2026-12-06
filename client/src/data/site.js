@@ -1,10 +1,10 @@
 export const SITE = {
-  name: 'TeamGenix',
-  tagline: 'Your Facility Management Partner',
+  name: 'Toopshine',
+  tagline: 'Ultimate Cleaning & Safety Supplies',
   phone: '+91 89185 86473',
   phoneLink: 'tel:+918918586473',
   whatsapp: '918918586473',
-  email: 'contact@teamgenix.in',
+  email: 'contact@toopshine.com',
   freeShippingAbove: 1999,
   catalogue: '/Teamgenix_Product_Catalogue.pdf',
 };
@@ -64,7 +64,7 @@ export const INDUSTRIES = [
 ];
 
 export const REVIEWS = [
-  { name: 'Ritwik Sen', role: 'Admin Head, IT Park · Salt Lake', rating: 5, text: 'Switched our whole campus to TeamGenix microfiber dry mops. Floors look better and refills last nearly twice as long.', product: 'tg-023' },
+  { name: 'Ritwik Sen', role: 'Admin Head, IT Park · Salt Lake', rating: 5, text: 'Switched our whole campus to Toopshine microfiber dry mops. Floors look better and refills last nearly twice as long.', product: 'tg-023' },
   { name: 'Dr. Ananya Ghosh', role: 'Facility Lead, Multi-speciality Hospital', rating: 5, text: 'The colour-coded wet mops and the 40 L trolley made zone hygiene audits so much easier. Delivery was on time too.', product: 'tg-065' },
   { name: 'Imran Qureshi', role: 'Housekeeping Manager, 4★ Hotel', rating: 4.5, text: 'Microfiber dusters are genuinely lint-free. Bulk pricing for 100+ pieces was very fair and the GST invoice came instantly.', product: 'tg-085' },
   { name: 'Priya Agarwal', role: 'Homeowner, Kolkata', rating: 5, text: 'Ordered one 21" wiper set for home — sturdy, no streaks, and the rod doesn’t wobble. Will order mops next.', product: 'tg-003' },

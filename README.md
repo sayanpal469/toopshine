@@ -1,4 +1,4 @@
-# Toopshine / TeamGenix
+# Toopshine
 
 One repo, one Node server, one domain:
 

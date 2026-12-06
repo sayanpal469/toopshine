@@ -3,11 +3,11 @@ import { Setting } from '../models/index.js';
 
 export const DEFAULT_SETTINGS = {
   store: {
-    name: 'TeamGenix',
-    tagline: 'Your Facility Management Partner',
+    name: 'Toopshine',
+    tagline: 'Ultimate Cleaning & Safety Supplies',
     phone: '+91 89185 86473',
     whatsapp: '918918586473',
-    email: 'contact@teamgenix.in',
+    email: 'contact@toopshine.com',
     address: 'Sector V, Salt Lake, Kolkata 700091, West Bengal',
     gstin: '',
     legalName: 'TeamGenix Facility Services Pvt. Ltd.',
@@ -22,7 +22,7 @@ export const DEFAULT_SETTINGS = {
     { min: 100, off: 15 },
   ],
   payments: { upi: true, card: true, net: true, cod: true, gateway: 'Razorpay', mode: 'Test' },
-  notifications: { newOrder: true, lowStock: true, newEnquiry: true, newReview: true, dailySummary: false, email: 'orders@teamgenix.in', whatsappAlerts: true },
+  notifications: { newOrder: true, lowStock: true, newEnquiry: true, newReview: true, dailySummary: false, email: 'orders@toopshine.com', whatsappAlerts: true },
 };
 
 export const DEFAULT_STOREFRONT = { announcements: [], heroSlides: [], industries: [], stats: [] };

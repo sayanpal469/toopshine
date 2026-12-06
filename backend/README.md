@@ -1,4 +1,4 @@
-# TeamGenix — API
+# Toopshine — API
 
 Node.js + Express 5 + Mongoose 8. Serves the store (`../client`) and the admin panel (`../admin`).
 

@@ -72,7 +72,7 @@ export function checkoutOptions(order) {
     orderId: order.payment.rzpOrderId,
     amount: paise(order.total),
     currency: 'INR',
-    name: 'TeamGenix',
+    name: 'Toopshine',
     description: `Order ${order.id}`,
     prefill: { name: order.name, email: order.email || undefined, contact: `+91${order.phone}` },
     method: order.pay, // preselect UPI / card / netbanking

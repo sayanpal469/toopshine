@@ -1,6 +1,6 @@
-# TeamGenix Facility Store (UI)
+# Toopshine Facility Store (UI)
 
-E-commerce storefront UI for TeamGenix housekeeping & facility-management supplies.
+E-commerce storefront UI for Toopshine housekeeping & facility-management supplies.
 React 19 + Vite 7 + Tailwind CSS v4 + Framer Motion + Zustand. Frontend only, no backend yet.
 
 ```bash

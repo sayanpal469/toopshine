@@ -121,7 +121,7 @@ export function OrderDrawer({ order, open, onClose }) {
     if (next === 'Shipped') return setShip(true);
     setOrderStatus(o.id, next).then(() => toast(`${o.id} → ${next}`)).catch(() => {});
   };
-  const wa = `https://wa.me/91${o.phone}?text=${encodeURIComponent(`Hi ${o.name.split(' ')[0]}, this is TeamGenix about your order ${o.id}.`)}`;
+  const wa = `https://wa.me/91${o.phone}?text=${encodeURIComponent(`Hi ${o.name.split(' ')[0]}, this is Toopshine about your order ${o.id}.`)}`;
 
   return (
     <>

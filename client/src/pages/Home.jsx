@@ -251,7 +251,7 @@ function BrandBand() {
         <div className="relative overflow-hidden rounded-xl bg-brand-900 text-cream-50">
           <div className="grid lg:grid-cols-2">
             <div className="relative z-10 p-7 sm:p-10 lg:p-14">
-              <p className="eyebrow text-leaf-500">Why TeamGenix</p>
+              <p className="eyebrow text-leaf-500">Why Toopshine</p>
               <h2 className="mt-3 text-[28px] font-semibold leading-[1.08] text-cream-50 lg:text-[44px]">
                 Tested on our sites
                 <span className="block font-script text-[1.25em] font-normal tracking-normal text-leaf-500">before yours.</span>
@@ -275,7 +275,7 @@ function BrandBand() {
               </div>
             </div>
             <div className="relative min-h-[260px]">
-              <img src="/images/hc-team.jpg" alt="TeamGenix housekeeping crew" className="absolute inset-0 size-full object-cover" />
+              <img src="/images/hc-team.jpg" alt="Toopshine housekeeping crew" className="absolute inset-0 size-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-b from-brand-900 via-transparent to-transparent lg:bg-gradient-to-r" />
             </div>
           </div>
@@ -350,7 +350,7 @@ function TradeBand() {
           <img src="/images/janitor.jpg" alt="" className="hidden h-36 w-28 shrink-0 rounded-lg object-cover lg:block" />
           <div>
             <h2 className="text-[26px] font-semibold leading-tight text-cream-50 lg:text-[36px]">
-              Join the <span className="font-script text-[1.2em] font-normal tracking-normal text-leaf-500">TeamGenix Trade</span> Club
+              Join the <span className="font-script text-[1.2em] font-normal tracking-normal text-leaf-500">Toopshine Trade</span> Club
             </h2>
             <p className="mt-2 max-w-md text-[13.5px] text-cream-50/70 lg:text-[15px]">
               Trade pricing, credit terms for verified businesses, restock reminders and early access to new products.

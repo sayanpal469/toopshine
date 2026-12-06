@@ -90,7 +90,7 @@ function EnquiryDrawer({ e, open, onClose }) {
   };
 
   const waText = [
-    `Hi ${d.name.split(' ')[0]}, thanks for your bulk enquiry with TeamGenix (${d.id}).`,
+    `Hi ${d.name.split(' ')[0]}, thanks for your bulk enquiry with Toopshine (${d.id}).`,
     '',
     ...d.items.map((it, i) => `${i + 1}. ${byId[it.id]?.name}${it.option ? ` (${it.option})` : ''} — ${it.qty} ${UNITS[byId[it.id]?.unit] ?? 'pcs'}`),
     '',
