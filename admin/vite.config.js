@@ -9,6 +9,8 @@ export default defineConfig(({ mode }) => {
   const target = env.DEV_API_PROXY || 'http://localhost:5000';
   const proxy = { '/api': { target, changeOrigin: true }, '/media': { target, changeOrigin: true } };
   return {
+    // served at https://<domain>/admin (the store owns /) — see backend/src/static.js
+    base: '/admin/',
     plugins: [react(), tailwindcss()],
     resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
     server: { port: 5174, proxy },

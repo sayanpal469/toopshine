@@ -81,5 +81,6 @@ export const env = {
   isTest: e.NODE_ENV === 'test',
   trustProxy: e.TRUST_PROXY ?? e.NODE_ENV === 'production',
   razorpay: e.RAZORPAY_KEY_ID ? { keyId: e.RAZORPAY_KEY_ID, mode: e.RAZORPAY_KEY_ID.startsWith('rzp_live_') ? 'Live' : 'Test' } : null,
-  corsOrigins: [...new Set([...withWww(e.CLIENT_URL), ...withWww(e.ADMIN_URL), ...e.CORS_EXTRA_ORIGINS])],
+  // API_PUBLIC_URL too: when store + admin are served by this server, browsers send it as Origin on POSTs
+  corsOrigins: [...new Set([...withWww(e.CLIENT_URL), ...withWww(e.ADMIN_URL), ...withWww(e.API_PUBLIC_URL), ...e.CORS_EXTRA_ORIGINS])],
 };

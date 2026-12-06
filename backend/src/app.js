@@ -11,6 +11,7 @@ import adminRoutes from './routes/admin/index.js';
 import publicRoutes from './routes/public/index.js';
 import webhookRoutes from './routes/webhooks.js';
 import { serveMedia } from './services/media.js';
+import { mountFrontends } from './static.js';
 import { ApiError } from './utils/ApiError.js';
 import { logger } from './utils/logger.js';
 
@@ -23,13 +24,13 @@ export function createApp() {
   app.use(
     pinoHttp({
       logger,
-      autoLogging: { ignore: (req) => req.url.startsWith('/media/') || req.url === '/health' },
+      autoLogging: { ignore: (req) => !req.url.startsWith('/api/') }, // log API calls only (not pages, assets, images)
       customLogLevel: (_req, res, err) => (err || res.statusCode >= 500 ? 'error' : res.statusCode >= 400 ? 'warn' : 'info'),
       serializers: { req: (req) => ({ method: req.method, url: req.url.split('?')[0] }), res: (res) => ({ status: res.statusCode }) },
     }),
   );
 
-  // API only serves JSON + images, so the strictest CSP works
+  // API serves JSON + images → strictest CSP. Frontend pages get their own policy in static.js
   app.use(
     helmet({
       contentSecurityPolicy: { useDefaults: false, directives: { defaultSrc: ["'none'"], frameAncestors: ["'none'"] } },
@@ -70,7 +71,12 @@ export function createApp() {
   app.use('/api/v1/public', publicRoutes);
   app.use('/api/v1/admin', adminRoutes);
 
-  app.get('/', (_req, res) => res.json({ name: 'TeamGenix API', version: 'v1' }));
+  app.use('/api', notFound); // unknown API paths stay JSON 404s, never the store page
+
+  // production: the same server also serves the store (/) and the admin panel (/admin)
+  const frontends = mountFrontends(app);
+  if (!frontends.client) app.get('/', (_req, res) => res.json({ name: 'TeamGenix API', version: 'v1' }));
+
   app.use(notFound);
   app.use(errorHandler);
   return app;

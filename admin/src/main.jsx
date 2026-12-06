@@ -26,7 +26,7 @@ const NotFound = lazy(() => import('./pages/NotFound'));
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/+$/, '') || '/'}>
       <Routes>
         <Route
           path="/login"

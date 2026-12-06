@@ -1,0 +1,17 @@
+{
+  "name": "toopshine",
+  "private": true,
+  "description": "TeamGenix store + admin + API, deployed as one Node server (store at /, admin at /admin, API at /api)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "npm run build:backend && npm run build:client && npm run build:admin",
+    "build:backend": "npm ci --prefix backend --omit=dev",
+    "build:client": "npm ci --prefix client --include=dev && npm run build --prefix client",
+    "build:admin": "npm ci --prefix admin --include=dev && npm run build --prefix admin",
+    "start": "npm start --prefix backend",
+    "seed": "npm run seed --prefix backend",
+    "create-admin": "npm run create-admin --prefix backend"
+  }
+}
