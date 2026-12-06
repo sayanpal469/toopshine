@@ -1,7 +1,11 @@
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import dotenv from 'dotenv';
 import { z } from 'zod';
 
 dotenv.config({ quiet: true });
+// production: non-secret defaults (site URLs) from backend/.env.production. Never overrides values already set.
+if (process.env.NODE_ENV === 'production') dotenv.config({ path: path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../.env.production'), quiet: true });
 
 const bool = z.enum(['true', 'false']).transform((v) => v === 'true');
 const csv = z
