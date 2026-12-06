@@ -9,10 +9,10 @@ export const EASE = [0.22, 1, 0.36, 1];
 /* ───────── Brand ───────── */
 export function Mark({ className = 'h-8 w-8' }) {
   return (
-    <svg viewBox="0 0 40 40" className={className} aria-hidden="true">
-      <rect x="14" y="2" width="12" height="12" rx="1.2" transform="rotate(45 20 8)" fill="#1d78c8" />
-      <rect x="6" y="10" width="12" height="12" rx="1.2" transform="rotate(45 12 16)" fill="#e0262d" />
-      <rect x="22" y="10" width="12" height="12" rx="1.2" transform="rotate(45 28 16)" fill="#7cb53b" />
+    <svg viewBox="0 0 64 64" className={className} aria-hidden="true">
+      <rect width="64" height="64" rx="14" fill="#00338c" />
+      <text x="29" y="52" textAnchor="middle" fontFamily="Arial Black, Arial, sans-serif" fontWeight="900" fontStyle="italic" fontSize="38" fill="#fff">T</text>
+      <path d="M49 21 L51.6 29.4 L60 32 L51.6 34.6 L49 43 L46.4 34.6 L38 32 L46.4 29.4 Z" fill="#2f9e01" />
     </svg>
   );
 }

@@ -2,7 +2,8 @@ import { motion } from 'framer-motion';
 import { ArrowRight, Eye, EyeOff, KeyRound, Lock, Mail, ShieldCheck } from 'lucide-react';
 import { useState } from 'react';
 import { Navigate, useLocation, useNavigate } from 'react-router-dom';
-import { Button, EASE, Mark } from '@/components/ui';
+import { Button, EASE } from '@/components/ui';
+import logoUrl from '@/assets/toopshine-logo.webp';
 import { request } from '@/lib/api';
 import { cn } from '@/lib/utils';
 import { toast, useAuth } from '@/store/ui';
@@ -84,11 +85,10 @@ export default function Login() {
         ))}
         <div className="relative flex h-full flex-col justify-between p-12 text-[#f8f7f3]">
           <div className="flex items-center gap-3">
-            <Mark className="h-10 w-10" />
-            <div className="leading-none">
-              <p className="text-lg font-bold tracking-[0.22em]">TEAMGENIX</p>
-              <p className="mt-1 text-[0.62rem] font-bold tracking-[0.36em] text-[#f8f7f3]/60">FACILITY STORE</p>
-            </div>
+            <span className="rounded-xl bg-white px-3 py-2 shadow-lg">
+              <img src={logoUrl} alt="Toopshine" width="517" height="180" className="h-12 w-auto" draggable="false" />
+            </span>
+            <p className="text-[0.62rem] font-bold tracking-[0.36em] text-[#f8f7f3]/60 uppercase">Admin console</p>
           </div>
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.3, duration: 0.7, ease: EASE }} className="max-w-md">
             <p className="text-xs font-bold tracking-[0.26em] text-[#7cb53b] uppercase">Admin console</p>
@@ -118,7 +118,7 @@ export default function Login() {
       {/* form */}
       <div className="flex items-center justify-center p-6">
         <motion.form initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, ease: EASE }} onSubmit={submit} className="w-full max-w-sm">
-          <Mark className="h-10 w-10 lg:hidden" />
+          <img src={logoUrl} alt="Toopshine" width="517" height="180" className="h-12 w-auto lg:hidden" draggable="false" />
           <h2 className="mt-4 text-[1.9rem] font-semibold lg:mt-0">{ticket ? 'Two-step check' : 'Sign in'}</h2>
           <p className="mt-1 text-sm text-ink-muted">{ticket ? 'Enter the 6-digit code from your authenticator app.' : 'Use your TeamGenix admin account.'}</p>
 

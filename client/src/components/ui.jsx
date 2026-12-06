@@ -3,39 +3,38 @@ import { motion } from 'framer-motion';
 import clsx from 'clsx';
 import { ArrowRight, Minus, Plus, Star } from 'lucide-react';
 import { inr, pctOff } from '../utils/format';
+import logoUrl from '../assets/toopshine-logo.webp';
 
 export const EASE = [0.2, 0.8, 0.2, 1];
 
-/* ---------- Brand mark: the three TeamGenix diamonds ---------- */
+/* ---------- Brand mark: Toopshine app icon (same as the favicon) ---------- */
 export function Mark({ className = 'size-6' }) {
   return (
-    <svg viewBox="0 0 40 40" className={className} aria-hidden="true">
-      <rect x="14" y="2" width="12" height="12" rx="1.2" transform="rotate(45 20 8)" fill="#1d78c8" />
-      <rect x="6" y="10" width="12" height="12" rx="1.2" transform="rotate(45 12 16)" fill="#e0262d" />
-      <rect x="22" y="10" width="12" height="12" rx="1.2" transform="rotate(45 28 16)" fill="#7cb53b" />
+    <svg viewBox="0 0 64 64" className={className} aria-hidden="true">
+      <rect width="64" height="64" rx="14" fill="#00338c" />
+      <text x="29" y="52" textAnchor="middle" fontFamily="Arial Black, Arial, sans-serif" fontWeight="900" fontStyle="italic" fontSize="38" fill="#fff">T</text>
+      <path d="M49 21 L51.6 29.4 L60 32 L51.6 34.6 L49 43 L46.4 34.6 L38 32 L46.4 29.4 Z" fill="#2f9e01" />
     </svg>
   );
 }
 
-export function Logo({ light = false, className, sub = true }) {
+/* ---------- Full Toopshine logo. On dark backgrounds (light) it sits on a white chip so the navy stays readable. ---------- */
+export function Logo({ light = false, className, size = 'md' }) {
   return (
-    <Link to="/" className={clsx('flex items-center gap-2', className)} aria-label="TeamGenix Store home">
-      <Mark className="size-7 shrink-0 lg:size-8" />
-      <span className="flex flex-col leading-none">
-        <span
-          className={clsx(
-            'font-sans text-[17px] font-semibold tracking-[0.22em] lg:text-[20px]',
-            light ? 'text-cream-50' : 'text-ink-900',
-          )}
-        >
-          TEAMGENIX
-        </span>
-        {sub && (
-          <span className={clsx('mt-1 text-[8.5px] font-bold tracking-[0.42em] lg:text-[9px]', light ? 'text-cream-50/60' : 'text-ink-500')}>
-            FACILITY STORE
-          </span>
-        )}
-      </span>
+    <Link
+      to="/"
+      className={clsx('flex shrink-0 items-center', light && 'rounded-lg bg-white px-2 py-1', className)}
+      aria-label="Toopshine — home"
+    >
+      <img
+        src={logoUrl}
+        alt="Toopshine — Ultimate Cleaning & Safety Supplies"
+        width="517"
+        height="180"
+        decoding="async"
+        className={clsx('w-auto select-none', size === 'sm' ? 'h-9' : 'h-11 lg:h-[52px]')}
+        draggable="false"
+      />
     </Link>
   );
 }

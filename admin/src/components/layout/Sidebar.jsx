@@ -6,19 +6,24 @@ import { cn } from '@/lib/utils';
 import { useNavCounts } from '@/store/derived';
 import { useUi } from '@/store/ui';
 import { Mark } from '../ui';
+import logoUrl from '@/assets/toopshine-logo.webp';
 import { navGroups } from './nav';
 
 function Brand({ collapsed }) {
   return (
     <div className={cn('flex h-16 items-center gap-2.5 px-4', collapsed && 'justify-center px-0')}>
-      <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-primary-soft">
-        <Mark className="h-7 w-7" />
-      </span>
-      <AnimatePresence initial={false}>
-        {!collapsed && (
-          <motion.div initial={{ opacity: 0, x: -6 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -6 }} className="min-w-0 leading-none">
-            <span className="block text-[1rem] font-bold tracking-[0.2em] text-ink">TEAMGENIX</span>
-            <span className="mt-1 block text-[0.6rem] font-bold tracking-[0.32em] text-ink-muted uppercase">Admin Console</span>
+      <AnimatePresence initial={false} mode="wait">
+        {collapsed ? (
+          <motion.span key="mark" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="shrink-0">
+            <Mark className="h-9 w-9" />
+          </motion.span>
+        ) : (
+          <motion.div key="logo" initial={{ opacity: 0, x: -6 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -6 }} className="flex min-w-0 items-center gap-2 leading-none">
+            {/* white chip keeps the navy logo readable in dark mode */}
+            <span className="shrink-0 rounded-lg bg-white px-1.5 py-1">
+              <img src={logoUrl} alt="Toopshine" width="517" height="180" className="h-8 w-auto" draggable="false" />
+            </span>
+            <span className="text-[0.58rem] font-bold tracking-[0.24em] text-ink-muted uppercase">Admin</span>
           </motion.div>
         )}
       </AnimatePresence>

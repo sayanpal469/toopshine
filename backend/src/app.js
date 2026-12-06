@@ -41,7 +41,9 @@ export function createApp() {
   );
 
   const allowed = new Set(env.corsOrigins);
+  // CORS only guards the API + images. Pages/assets are same-origin; Vite's crossorigin tags still send Origin.
   app.use(
+    ['/api', '/media'],
     cors({
       origin(origin, cb) {
         // no Origin = same-origin, curl or server-to-server

@@ -327,7 +327,7 @@ function MobileMenu() {
   return (
     <Drawer open={open} onClose={close} side="left">
       <div className="flex items-center justify-between border-b border-sand-200 px-5 py-4">
-        <Logo />
+        <Logo size="sm" />
         <button type="button" onClick={close} aria-label="Close menu" className="grid size-9 place-items-center rounded-full hover:bg-ink-900/5">
           <X className="size-5" />
         </button>

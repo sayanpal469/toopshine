@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
-  <rect width="40" height="40" rx="9" fill="#0b2a4a"/>
-  <rect x="15" y="5" width="10" height="10" rx="1.2" transform="rotate(45 20 10)" fill="#1d78c8"/>
-  <rect x="8" y="12" width="10" height="10" rx="1.2" transform="rotate(45 13 17)" fill="#e0262d"/>
-  <rect x="22" y="12" width="10" height="10" rx="1.2" transform="rotate(45 27 17)" fill="#7cb53b"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#00338c"/>
+  <text x="29" y="52" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-style="italic" font-size="38" fill="#ffffff">T</text>
+  <path d="M49 21 L51.6 29.4 L60 32 L51.6 34.6 L49 43 L46.4 34.6 L38 32 L46.4 29.4 Z" fill="#2f9e01"/>
 </svg>
