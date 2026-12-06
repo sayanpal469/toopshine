@@ -1,0 +1,156 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---------- TeamGenix Admin tokens ----------
+   Same brand as the store (deep navy + red / blue / green diamonds,
+   cream canvas) — plus a dark mode for long shifts.                  */
+:root {
+  --bg: #f6f5f1;
+  --surface: #ffffff;
+  --surface-2: #faf9f6;
+  --sand: #ebe8e0;
+  --primary: #0b2a4a;
+  --primary-hover: #103e6b;
+  --primary-soft: #e8f0f8;
+  --primary-fg: #f8f7f3;
+  --accent: #1d78c8;
+  --accent-soft: #e3edf7;
+  --ink: #111317;
+  --ink-2: #2a2d33;
+  --ink-muted: #686c74;
+  --border: #e6e3db;
+  --success: #2e7d4f;
+  --success-soft: #e6f3eb;
+  --leaf: #7cb53b;
+  --warning: #b86e14;
+  --warning-soft: #fcf0dc;
+  --danger: #d0312d;
+  --danger-soft: #fbe7e7;
+  --info: #1d78c8;
+  --info-soft: #e3edf7;
+
+  --shadow-soft: 0 1px 2px rgb(17 19 23 / 0.04), 0 6px 20px -12px rgb(11 42 74 / 0.18);
+  --shadow-lift: 0 2px 6px rgb(17 19 23 / 0.05), 0 22px 44px -20px rgb(11 42 74 / 0.35);
+}
+
+.dark {
+  --bg: #0a111b;
+  --surface: #111a27;
+  --surface-2: #152030;
+  --sand: #1e2b3d;
+  --primary: #5aa7ec;
+  --primary-hover: #7cbaf1;
+  --primary-soft: #14273d;
+  --primary-fg: #06121f;
+  --accent: #5aa7ec;
+  --accent-soft: #14273d;
+  --ink: #eef2f7;
+  --ink-2: #d3dae4;
+  --ink-muted: #8f9bab;
+  --border: #1f2c3e;
+  --success: #4fc17e;
+  --success-soft: #11291c;
+  --leaf: #8fcc4c;
+  --warning: #f0b24a;
+  --warning-soft: #33260f;
+  --danger: #f06a63;
+  --danger-soft: #361717;
+  --info: #7cbaf1;
+  --info-soft: #14273d;
+  --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.3), 0 6px 20px -10px rgb(0 0 0 / 0.6);
+  --shadow-lift: 0 2px 6px rgb(0 0 0 / 0.35), 0 22px 44px -20px rgb(0 0 0 / 0.8);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-sand: var(--sand);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-fg: var(--primary-fg);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-muted: var(--ink-muted);
+  --color-border: var(--border);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-leaf: var(--leaf);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+
+  --color-ruby: #e0262d;
+  --color-azure: #1d78c8;
+  --color-lime: #7cb53b;
+
+  --font-display: 'Bricolage Grotesque Variable', 'Manrope Variable', system-ui, sans-serif;
+  --font-sans: 'Manrope Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --animate-shimmer: shimmer 1.6s linear infinite;
+  --animate-fade-in: fade-in 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes shimmer {
+  from { background-position: -200% 0; }
+  to { background-position: 200% 0; }
+}
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+html { -webkit-tap-highlight-color: transparent; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s, color 0.3s;
+}
+h1, h2, h3, .font-display { font-family: var(--font-display); letter-spacing: -0.02em; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+::selection { background: var(--primary); color: var(--primary-fg); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+/* form fields draw their own focus ring */
+input:focus-visible, textarea:focus-visible, select:focus-visible { outline: none; }
+input[type='number']::-webkit-inner-spin-button { -webkit-appearance: none; }
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.thin-scroll { scrollbar-width: thin; scrollbar-color: var(--sand) transparent; }
+.tabular { font-variant-numeric: tabular-nums; }
+
+.skeleton {
+  background: linear-gradient(90deg, var(--sand) 25%, var(--surface-2) 37%, var(--sand) 63%);
+  background-size: 400% 100%;
+  animation: var(--animate-shimmer);
+}
+
+/* product photos are shot on off-white — blend into tiles in light mode */
+.photo-tile { background: #efeeea; }
+.photo-tile img { mix-blend-mode: multiply; }
+.dark .photo-tile { background: #e9e8e3; }
+
+/* Recharts follows the theme */
+.recharts-cartesian-grid line { stroke: var(--border); }
+.recharts-text { fill: var(--ink-muted); font-size: 12px; }
+.recharts-surface:focus, .recharts-wrapper:focus, .recharts-sector:focus { outline: none; }
+
+@media print {
+  .no-print { display: none !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

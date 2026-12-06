@@ -1,0 +1,11 @@
+export const ORDER_STATUSES = ['Placed', 'Packed', 'Shipped', 'Out for delivery', 'Delivered', 'Cancelled', 'Returned'];
+export const ORDER_FLOW = ['Placed', 'Packed', 'Shipped', 'Out for delivery', 'Delivered'];
+export const PAY_METHODS = { upi: 'UPI', card: 'Card', net: 'Net banking', cod: 'Cash on delivery' };
+export const PAY_STATUSES = ['Paid', 'Pending', 'Refunded', 'Failed'];
+export const ENQUIRY_STATUSES = ['New', 'Contacted', 'Quoted', 'Won', 'Lost'];
+export const ENQUIRY_SOURCES = ['WhatsApp', 'Bulk form', 'Phone', 'Email'];
+export const PRODUCT_STATUSES = ['Active', 'Draft', 'Archived'];
+export const BADGES = ['BESTSELLER', 'NEW', 'ECO', 'HOSPITAL GRADE'];
+export const UNITS = { pc: 'pcs', pair: 'pairs', dozen: 'dozen' };
+export const COURIERS = ['Delhivery', 'Blue Dart', 'DTDC', 'Ekart', 'XpressBees', 'Own fleet (Kolkata)'];
+export const STATES = ['West Bengal', 'Odisha', 'Bihar', 'Jharkhand', 'Assam', 'Maharashtra', 'Karnataka', 'Delhi', 'Tamil Nadu', 'Telangana', 'Uttar Pradesh', 'Gujarat'];
