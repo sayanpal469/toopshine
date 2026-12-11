@@ -1,7 +1,10 @@
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import dotenv from 'dotenv';
 import { z } from 'zod';
 
-dotenv.config({ quiet: true });
+// backend/.env, wherever the process was started from (the host may start it from the repo root)
+dotenv.config({ path: path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../.env'), quiet: true });
 
 const bool = z.enum(['true', 'false']).transform((v) => v === 'true');
 const csv = z
@@ -12,7 +15,12 @@ const csv = z
 const schema = z
   .object({
     NODE_ENV: z.enum(['development', 'production', 'test']).default('development'),
-    PORT: z.coerce.number().int().positive().default(5000),
+    /** a port number, or a pipe/socket path (some hosts, e.g. LiteSpeed/Passenger, pass one) */
+    PORT: z
+      .string()
+      .trim()
+      .default('5000')
+      .transform((v) => (/^\d+$/.test(v) ? Number(v) : v)),
     API_PUBLIC_URL: z.string().url().default('http://localhost:5000'),
     CLIENT_URL: z.string().url().default('http://localhost:5173'),
     ADMIN_URL: z.string().url().default('http://localhost:5174'),
@@ -59,10 +67,11 @@ const schema = z
 
 const parsed = schema.safeParse(process.env);
 if (!parsed.success) {
-  console.error('\n✖ Invalid environment configuration:\n');
-  for (const issue of parsed.error.issues) console.error(`  • ${issue.path.join('.') || 'env'}: ${issue.message}`);
-  console.error('\nCopy .env.example to .env and fill in the values.\n');
-  process.exit(1);
+  const lines = parsed.error.issues.map((issue) => `  • ${issue.path.join('.') || 'env'}: ${issue.message}`);
+  // thrown (not process.exit) so the root server.js entry can still answer with a 503 page and log why
+  const err = new Error(`Invalid environment configuration:\n${lines.join('\n')}\nSet these in .env (local) or the host's environment variables.`);
+  err.code = 'INVALID_ENV';
+  throw err;
 }
 
 const e = parsed.data;

@@ -2,6 +2,7 @@
   "name": "toopshine",
   "private": true,
   "description": "Toopshine store + admin + API, deployed as one Node server (store at /, admin at /admin, API at /api)",
+  "main": "server.js",
   "engines": {
     "node": ">=20"
   },
@@ -10,7 +11,7 @@
     "build:backend": "npm ci --prefix backend --omit=dev",
     "build:client": "npm ci --prefix client --include=dev && npm run build --prefix client",
     "build:admin": "npm ci --prefix admin --include=dev && npm run build --prefix admin",
-    "start": "npm start --prefix backend",
+    "start": "node server.js",
     "seed": "npm run seed --prefix backend",
     "create-admin": "npm run create-admin --prefix backend"
   }
